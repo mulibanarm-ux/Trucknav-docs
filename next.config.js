@@ -6,6 +6,10 @@ const nextConfig = {
   experimental: {
     mdxRs: false,
   },
+  onDemandEntries: {
+    maxInactiveAge: 60 * 1000,
+    pagesBufferLength: 5,
+  },
 };
 
 module.exports = nextConfig;
